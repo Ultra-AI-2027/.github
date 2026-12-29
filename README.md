@@ -10,8 +10,8 @@
 Ultra AI 2027 - top AI tools and assistants - 2027 edition.
 
 ## Repositories
-- [Ultra-Flux-2027](https://github.com/Ultra-AI-2027/Ultra-Flux-2027)
-- [Ultra-ElevenLabs-2027](https://github.com/Ultra-AI-2027/Ultra-ElevenLabs-2027)
+- [Ultra-Flux-Pro-2027](https://github.com/Ultra-AI-2027/Ultra-Flux-Pro-2027)
+- [Ultra-ElevenLabs-Pro-2027](https://github.com/Ultra-AI-2027/Ultra-ElevenLabs-Pro-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
